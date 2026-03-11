@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Priya | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#d9c8bb;
+}
+
+.wrapper{
+    width:90%;
+    margin:40px auto;
+    background:#f3ebe4;
+    padding:50px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:70px;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:18px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    margin-left:25px;
+    font-size:14px;
+}
+
+.nav-links a:hover{
+    text-decoration:underline;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    margin-bottom:80px;
+}
+
+.hero img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.hero-text h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero-text h3{
+    font-weight:normal;
+    margin-bottom:15px;
+    color:#555;
+}
+
+.hero-text p{
+    max-width:400px;
+    font-size:14px;
+    line-height:1.6;
+}
+
+section{
+    margin-bottom:70px;
+}
+
+section h2{
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:5px;
+}
+
+.button-links{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.button-links a{
+    padding:10px 25px;
+    background:#7e6d63;
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.button-links a:hover{
+    background:#5c4e47;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+    color:#444;
+    border-top:1px solid #ccc;
+}
+
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="navbar">
+        <div class="logo">● Sai Priya</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="Education.html">Education</a>
+            <a href="projects.html">Projects</a>
+            <a href="Skills.html">Skills</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="hero" id="about">
+        <img src="myimage.jpeg" alt="Sai Priya">
+
+        <div class="hero-text">
+            <h1>Hello! I'm Sai Priya</h1>
+            <h3>A Bit About Me</h3>
+
+            <p>
+            I am a dedicated Computer Science Engineering student with a strong
+            interest in software development and web technologies. I enjoy solving
+            real-world problems through programming and building structured,
+            user-friendly applications.<br><br>
+
+            Over time, I have developed projects using Java, HTML, and CSS,
+            focusing on clean design, logical thinking, and efficient coding.
+            I am continuously learning new technologies and improving my
+            problem-solving skills.<br><br>
+
+            My goal is to grow as a full-stack developer and contribute to
+            impactful software solutions while constantly enhancing my technical
+            and professional abilities.
+            </p>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>© 2026 KOLAN SAI PRIYA</footer>
+
+</body>
+</html>

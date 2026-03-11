@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Task Board</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, rgb(143, 143, 249), rgb(191, 147, 252),rgb(227, 151, 250));
+            text-align: center;
+        }
+
+        .taskCard {
+            display: flex;
+            flex-wrap: wrap;
+            background: linear-gradient(to bottom, rgb(174, 94, 223),rgb(238, 144, 218));
+            padding: 10px;
+            margin: 10px auto;
+            width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px gray;
+        }
+
+        .deleteBtn {
+            background-color:rgb(238, 124, 198);
+            color: white;
+            margin-left: auto;
+            border: none;
+            padding: 5px 10px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Task Board</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button id="addBtn">Add Task</button>
+
+    <div id="taskContainer"></div>
+
+<script>
+    const taskInput = document.getElementById("taskInput");
+    const addBtn = document.getElementById("addBtn");
+    const taskContainer = document.getElementById("taskContainer");
+    let count = 0;
+    addBtn.addEventListener("click", function() {
+        let taskText = taskInput.value;
+        if(taskText === "")
+        {
+            alert("Please enter a task");
+            return;
+        } 
+        let taskDiv = document.createElement("div");
+        taskDiv.classList.add("taskCard");
+        count++;
+        taskDiv.id = "task" + count;
+        taskDiv.textContent = taskText;
+
+        //create delete button
+        let deleteBtn = document.createElement("button");
+        deleteBtn.textContent = "Delete";
+        deleteBtn.classList.add("deleteBtn");
+
+        //appending task card to the task container
+        taskDiv.appendChild(deleteBtn);
+        taskContainer.appendChild(taskDiv);
+        taskInput.value = "";
+
+        //add event listener to
+        deleteBtn.addEventListener("click", function(){
+            taskDiv.remove();
+        });
+    });
+</script>
+
+</body>
+</html>

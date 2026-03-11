@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(to top,green,yellow);
+            margin: 0;
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            height: 100vh;
+            font-size: 35px;
+            color: green;
+        }
+        label{
+            font-size: 45px;
+            padding: 30px;
+        }
+        button{
+            border-radius: 10px;
+            width: 60px;
+            height: 40px;
+            margin: 10px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bold;
+            color: white;
+            background-color: black;
+            transition: all 0.3s ease;
+        }
+        button:hover{
+            transform: scale(1.2);
+            box-shadow: 2px 2px 2px gray;
+            background-color: rgb(42, 164, 60);
+        }
+    </style>
+</head>
+<body>
+    <h1>Counter</h1>
+    <label id="number">0</label>
+    <div>
+        <button id="raise">Raise</button>
+        <button id="clear">Clear</button>
+        <button id="down">Down</button>
+    </div>
+    <h4 id="message"></h4>
+    <script>
+        const labelValue = document.getElementById("number");
+        const raiseBtn = document.getElementById("raise");
+        const clearBtn = document.getElementById("clear");
+        const downBtn = document.getElementById("down");
+        const message = document.getElementById("message");
+        let count=0;
+        raiseBtn.onclick = function(){
+            count++;
+            labelValue.textContent = count;
+            message.textContent = "Counter Rasied";
+        }
+        downBtn.onclick = function(){
+            count--;
+            labelValue.textContent = count;
+            message.textContent = "Counter Decreased";
+        }
+      clearBtn.onclick = function(){
+            count=0;
+            labelValue.textContent = count;
+            message.textContent = "Counter cleared";
+        }
+    </script>
+</body>
+</html>

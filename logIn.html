@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(to bottom , green, yellow);
+            text-align: center;
+            margin: 0;
+            height: 100ch;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bold;
+            color: white;
+        }
+        label{
+            padding:15px;
+            font-size:25px;
+        }
+            input{
+                margin:5px; 
+            }
+            .btn{
+                display:flex;
+                flex-direction: row;
+                gap:20px;
+                justify-content: center;
+                margin: 20px;
+            }
+            button{
+                width: 60px;
+                height: 30px;
+                border-radius: 10px;
+                background-color: green;
+                transition: all 0.3s ease;
+                color:white;
+            }
+            button:hover{
+                transform: translate(-5px);
+                background-color: darkmagenta;
+                box-shadow: gray;
+            }
+    </style>
+</head>
+<body>
+    <h1>Login</h1>
+    <div>
+        <a href="Birdsweb.html"></a>
+       <label>Username</label>
+       <input type="text" id="username">
+      <br>
+      <br>
+      <label>Password</label>
+      <input type="password" id="password">
+    </div>
+    <br>
+    <div>
+        <button id="login">Login</button>
+        <button id="cancel">Cancel</button>
+    </div>
+    <h4 id="result"></h4>
+    <script>
+        const userName = document.getElementById("username");
+        const password = document.getElementById("password");
+        const loginBtn = document.getElementById("login");
+        const cancelBtn = document.getElementById("cancel");
+        const resultMessage = document.getElementById("result");
+        let user1 = "saipriya";
+        let pass1 = "saipriya1659";
+        let userInput = userName.value;
+        let passInput = password.value;
+        lohinBtn.onclick = function(){
+            if(userInput === user1 && passInput === pass1)
+                resutlMessage.textContent = "Login Successful";
+            else
+            resultMessage.textContent = "Login Failed";
+        }
+    </script>
+</body>
+</html>
